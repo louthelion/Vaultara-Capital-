@@ -525,6 +525,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .learning-path ol { margin: 10px 0 0; padding-left: 20px; }
 .books-note { max-width: 880px; margin: 0 auto 16px; color: var(--muted); line-height: 1.65; }
 .book-topic-label { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--blue-dark) !important; }
+.book-cover-image img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.book-subtitle { margin: 0 0 10px; font-weight: 700; color: var(--navy) !important; }
+.book-quote { margin: 14px 0; padding: 14px 18px; border-left: 4px solid var(--blue); background: #eaf1fa; border-radius: 0 12px 12px 0; }
+.book-quote p { margin: 0; font-style: italic; }
+.book-quote cite { display: block; margin-top: 8px; font-size: 13px; font-style: normal; font-weight: 700; color: var(--blue-dark); }
+.book-status { font-weight: 800; color: var(--navy) !important; }
 .network-bar-credit { color: rgba(255, 255, 255, .68); }
 @media (max-width: 760px) {
   .funding-readiness { grid-template-columns: 1fr; }

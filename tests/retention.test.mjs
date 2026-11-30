@@ -151,24 +151,32 @@ test("article pages: the FULL briefing lives on the story's own page — every p
   }
 });
 
-test("bookshop: distinct from news, honest My Books structure, placeholder-only doors, no invented prices", () => {
+test("bookshop: distinct from news, honest My Books structure, no doors and no invented prices", () => {
   const page = read("books.html");
   const books = section(page, 'id="books"', '<section class="section section-soft"');
   // The bookshop is its own page now, distinct from news — it says so.
   assert.ok(books.includes("This shelf is not news"), "bookshop states it is distinct from news");
-  // My Books slots
-  for (const slot of ["book-cover-slot", "book-title-slot", "book-summary-slot", "book-price-slot"]) {
-    assert.ok(books.includes(slot), `slot present: ${slot}`);
-  }
-  assert.ok(books.includes("Price: to be announced"), "no invented price; TBA stated");
-  assert.ok(books.includes("in preparation"), "honest launch state");
-  assert.ok(books.includes("Buy here — not yet available"), "Buy here door present but inactive");
-  assert.ok(books.includes("Buy on Amazon — not yet available"), "Buy on Amazon door present but inactive");
+  // My Books: the real Book 3 card. The topic slots were retired on
+  // 2026-11-30 (Luders' ruling: each book lives only on its own company's
+  // page, and appears once WRITTEN — real cover, real quote, status words,
+  // where-to-buy in plain words only; no price and no buy doors until the
+  // book is actually published).
+  assert.ok(books.includes('src="images/books/book-3-cover.jpg"'), "real Book 3 cover on the shelf");
+  assert.ok(books.includes("Credit the Simple Way"), "Book 3 title present");
+  assert.ok(books.includes("How Credit Really Works, What Hurts It, What Heals It"), "Book 3 subtitle present");
+  assert.ok(books.includes("Credit is not magic and it is not shame"), "current quote from Book 3 present");
+  assert.ok(books.includes("written — not yet published"), "honest launch state: written, not published");
+  assert.ok(books.includes("nothing to buy today"), "nothing for sale today, stated in words");
+  assert.ok(books.includes("will be sold on Amazon"), "where-to-buy stated in plain words only");
+  assert.ok(!books.includes("book-topic-slot"), "topic slots retired");
+  assert.ok(!books.includes("Price: to be announced"), "no topic-slot price placeholder remains");
+  assert.ok(!books.includes("Buy here — not yet available"), "no pre-publish door shapes");
+  assert.ok(!books.includes("Buy on Amazon — not yet available"), "no pre-publish door shapes");
   assert.ok(!/amazon\.com/i.test(books), "no invented Amazon URL");
   assert.ok(!/\$\s?\d/.test(books), "no dollar prices anywhere in the bookshop");
-  // My Books doors are inactive spans, not links.
+  // My Books carries no links at all before publish.
   const myBooks = books.slice(books.indexOf("My Books"), books.indexOf("Recommended reading"));
-  assert.ok(!/<a\s/i.test(myBooks), "My Books doors are not links yet");
+  assert.ok(!/<a\s/i.test(myBooks), "My Books has no links before publish");
   // Recommended reading: real books, named authors, on-page summaries, placeholder doors only.
   assert.ok(books.includes("Profit First") && books.includes("Mike Michalowicz"));
   assert.ok(books.includes("The E-Myth Revisited") && books.includes("Michael E. Gerber"));
@@ -176,27 +184,27 @@ test("bookshop: distinct from news, honest My Books structure, placeholder-only 
   assert.ok(!/href="https?:\/\//.test(books), "bookshop has no outbound hrefs at all yet");
 });
 
-test("bookshop topic slots + learning path: two TOPIC slots (Credit + Opening a Business), generic coming-soon copy replaced by the path", () => {
+test("bookshop My Books + learning path: the real Book 3 card (topic slots retired), generic coming-soon copy replaced by the path", () => {
   const page = read("books.html");
   const books = section(page, 'id="books"', '<section class="section section-soft"');
-  // (a) Both book topic slots are present in the books section, labelled as topics, NOT titles.
-  assert.equal((books.match(/book-topic-slot/g) || []).length, 2, "exactly two topic-slot cards");
-  assert.ok(books.includes('data-book-topic="credit"'), "Credit topic slot present");
-  assert.ok(books.includes('data-book-topic="opening-a-business"'), "Opening a Business topic slot present");
-  assert.ok(books.includes("Topic slot — Credit"), "Credit slot labelled as a topic");
-  assert.ok(books.includes("Topic slot — Opening a Business"), "Opening a Business slot labelled as a topic");
-  assert.ok(books.includes("explain credit in plain words"), "Credit slot: credit explained in plain words");
-  assert.ok(books.includes("how to open and run a business"), "Opening a Business slot: opening and running a business");
-  assert.equal((books.match(/not a title yet/g) || []).length, 2, "each slot says its topic is not a title yet");
-  // Each slot reuses the card structure: cover/title/summary/price slots, price TBA, both doors inactive.
-  for (const slot of ["book-cover-slot", "book-title-slot", "book-summary-slot", "book-price-slot"]) {
-    assert.ok((books.split(slot).length - 1) >= 2, `${slot} present on both topic slots`);
-  }
+  // (a) The My Books shelf carries ONE real book — Book 3, Credit the
+  // Simple Way. The two topic slots were retired on 2026-11-30: the Credit
+  // slot is filled by the real book (real cover, real quote, written — not
+  // yet published), and the Opening a Business slot is gone entirely — that
+  // subject is Book 4, Building a Business the Simple Way, whose home is
+  // the TitanCore Holdings site (one book, one home).
+  assert.ok(!books.includes("book-topic-slot"), "no topic-slot cards remain");
+  assert.ok(!books.includes('data-book-topic="opening-a-business"'), "Opening a Business slot retired to TitanCore");
+  assert.ok(!books.includes("not a title yet"), "no topic-slot placeholder copy remains");
+  assert.ok(books.includes("Credit the Simple Way"), "Book 3 on the shelf");
+  assert.ok(books.includes('src="images/books/book-3-cover.jpg"'), "Book 3 carries its real cover");
+  assert.ok(books.includes("locked out of credit and funding"), "Book 3 summary present in full");
   const myBooks = books.slice(books.indexOf("My Books"), books.indexOf("Recommended reading"));
-  assert.equal((myBooks.match(/is-disabled/g) || []).length, 4, "both doors inactive on both topic slots (2 slots x 2 doors)");
-  assert.ok(!/<a\s/i.test(myBooks), "topic-slot doors are inactive spans, not links");
-  assert.ok(!/\$\s?\d/.test(myBooks), "no invented prices on the topic slots");
-  assert.ok(!/amazon\.com/i.test(myBooks), "no invented Amazon URL on the topic slots");
+  assert.ok(myBooks.includes("Credit is not magic and it is not shame"), "current quote from the book itself, on the card");
+  assert.ok(myBooks.includes("written — not yet published"), "honest state on the card: written, not published");
+  assert.ok(!/<a\s/i.test(myBooks), "My Books has no links before publish");
+  assert.ok(!/\$\s?\d/.test(myBooks), "no invented prices on the shelf");
+  assert.ok(!/amazon\.com/i.test(myBooks), "no invented Amazon URL on the shelf");
   // (b) The generic coming-soon copy is GONE, replaced by the learning-path framing.
   assert.ok(!/coming soon/i.test(books), "old generic coming-soon copy must be gone from the Books section");
   assert.ok(books.includes("Vaultara's learning path"), "learning path framing present");
@@ -208,7 +216,7 @@ test("bookshop topic slots + learning path: two TOPIC slots (Credit + Opening a 
   assert.ok(path.includes('href="news.html"'), "Step 1 points at the News page");
   assert.ok(path.includes("credit and business news"), "Step 1 points at the credit/business news");
   assert.ok(path.includes("funding-readiness guidance"), "Step 1 points at the funding-readiness value");
-  assert.ok(path.includes("Credit, and Opening a Business"), "Step 2 names both book topics");
+  assert.ok(path.includes("Credit the Simple Way"), "Step 2 names the real book");
   assert.ok(path.includes('href="contact.html"'), "Step 3 uses the intake/contact door on the Contact page");
   assert.ok(path.includes("so much valuable information"), "the retention point of the path is stated");
   // Step 1's funding-readiness guidance moved with the path onto this page
