@@ -31,6 +31,68 @@
 window.VAULTARA_LOCAL_NEWS = [
 
   {
+    dateISO: "2026-12-29",
+    slug: "news-sba-lending-slips-smaller-loans.html",
+    lane: "National & World",
+    standfirst: "Small businesses received 62,205 SBA 7(a) and 504 loans totalling $39.5 billion in fiscal 2026 — and an independent analysis found loans under $500,000 fell 38%, the sharpest pullback in the program.",
+    dateLabel: "December 29, 2026",
+    headline: "SBA lending slips in fiscal 2026, and smaller loans fall the hardest",
+    body: [
+      "Small businesses received 62,205 loans totaling $39.5 billion through the U.S. Small Business Administration's 7(a) and 504 programs in the fiscal year ended October 31, 2026, and an independent analysis by Lumos, an SBA analytics platform, found that loans under $500,000 fell 38%. That is a step down from fiscal 2025, which set a record with 84,400 loans under the same two programs valued at $44.8 billion. The SBA attributed part of the following year's decrease to a 43-day federal shutdown that halted lending.",
+      "The rules around those loans changed at the same time. The SBA tightened credit standards, lowered the threshold for streamlined underwriting from $500,000 to $350,000, and required full U.S. citizen ownership for the 7(a) and 504 programs, with that ownership rule later extended to the microloan program, whose loans can reach $50,000. In the other direction, the borrowing cap discussed in the report rose from $5 million to $10 million, and the agency proposed expanding the size thresholds for businesses that qualify as small. About 60% of the agency's lending reaches businesses with six or fewer employees, the SBA has said.",
+      "For an owner, the practical lesson is preparation, not panic. Stricter credit checks mean a lender will look closely at payment history and clean, current financial records before it looks at anything else. A business that may need credit in 2027 does well to get its books, tax returns, and credit picture in order before it applies, and to understand that smaller requests are facing the sharpest pullback. A review of readiness can help an owner see where a file is weak — it does not guarantee that any lender will approve a loan. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      alt: "A modern office building seen from street level",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Financiora, reporting SBA fiscal 2026 totals and a Lumos analysis of loans under $500,000",
+    sourceDateLabel: "December 28, 2026",
+  },
+  {
+    dateISO: "2026-12-29",
+    slug: "news-bank-approvals-financials-top-denial.html",
+    lane: "National & World",
+    standfirst: "The Kansas City Fed's third-quarter survey of 145 banks found approvals down 2 points at large and midsized banks — and borrower financials named as the most common reason for a denial, at about 66%.",
+    dateLabel: "December 29, 2026",
+    headline: "Banks are still lending, but approvals slipped and financials are the top reason for a no",
+    body: [
+      "The Federal Reserve Bank of Kansas City's Small Business Lending Survey for the third quarter of 2026, released December 17, 2026, covered 145 banks that reported more than $73 billion in small business loans. On net, about 16% of respondents reported tightening credit standards, continuing a long trend, and on net about 10% said applicant credit quality had declined — a trend the Kansas City Fed dates to the second quarter of 2022. Application approval rates fell by 2 percentage points from the prior quarter at both large and midsized banks, while small bank approval rates stayed relatively stable; year over year, midsized banks reported the largest change, from 81% to 75%.",
+      "Lending itself did not stop. Compared with the second quarter, total new small business loans increased 5.3%, with new term loans up 9.1% and new credit lines down 3.8%. Compared with the third quarter of 2025, total new loans increased 7.8%, with new term loans up 12.8% partly offset by a 3.5% decrease in new credit lines, while outstanding small business loan balances were basically unchanged quarter over quarter and up 2.4% year over year. Median total credit line usage eased slightly, from 40.2% to 39.6%.",
+      "Rates moved up on new term loans in the quarter. The Kansas City Fed reported that median variable rates offered at urban banks remained the highest, at 7.2%, up 19 basis points quarter over quarter, while variable rates at rural banks remained the lowest, at 6.8%. This survey covers the third quarter, so it does not capture the Federal Reserve's later December decision.",
+      "The clearest takeaway for owners is what banks say when they turn someone down. About 66% of respondents said borrower financials were the most common reason for denying a loan, ahead of credit history and collateral. Clean, reconciled financial statements are the part of an application an owner controls most directly. Getting financials in shape before applying can improve how a file reads to a lender, but it is not a promise of approval. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80",
+      alt: "A pen resting on signed paperwork on a desk",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Federal Reserve Bank of Kansas City, Small Business Lending Survey, Q3 2026",
+    sourceDateLabel: "Released December 17, 2026",
+  },
+  {
+    dateISO: "2026-12-29",
+    slug: "news-florida-sba-disaster-loans-eidl-open.html",
+    lane: "Florida & Local",
+    standfirst: "For Panhandle businesses hit by Hurricane Isaias, the SBA physical-damage deadline was December 28 — but economic-injury applications stay open until July 27, 2027, with more than $26 million already approved.",
+    dateLabel: "December 29, 2026",
+    headline: "Florida Panhandle businesses: the SBA disaster-loan physical-damage deadline was December 28, and the economic-injury door stays open into 2027",
+    body: [
+      "For Florida Panhandle businesses hit by Hurricane Isaias, which struck during the incident period of October 6-12, 2026, the deadline to apply for SBA low-interest disaster loans for physical damage was Monday, December 28, 2026. The SBA said on December 15, 2026 that it had already approved more than $26 million in disaster loans as of December 14 — more than $23.6 million in home and personal property loans and more than $2.4 million in business physical damage and economic injury loans. A presidential major disaster declaration for Florida (FEMA-4955-DR) was issued October 27, 2026, and the SBA declaration is FL-20045.",
+      "The counties eligible for both physical damage loans and Economic Injury Disaster Loans (EIDL) are Bay, Escambia, Gulf, Holmes, Okaloosa, Santa Rosa, Walton, and Washington. Calhoun, Franklin, Jackson, and Liberty counties in Florida are eligible for EIDL only, meaning working-capital help for payroll, rent, and fixed debts when the disaster caused economic injury even without physical damage. Businesses of any size and most private nonprofits may borrow up to $2 million for disaster-damaged real estate, machinery, equipment, inventory, and other business assets not fully covered by insurance, with rates as low as 4% for businesses and terms up to 30 years, and no interest accruing and no payments due for 12 months from first disbursement.",
+      "The second clock matters most for Panhandle owners who missed the first one: economic injury applications are due July 27, 2027, and the SBA states it will accept applications for 60 days after each deadline. Owners should treat that grace period as a safety net, not a plan, and file as early as they can. The SBA determines eligibility and sets each loan's amount and terms based on the applicant's financial condition, so applying is a request for a decision — not a guarantee of one. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+      alt: "The storefront of a small retail business on a main street",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "eLoanTree, reporting SBA statements of November 30 and December 15, 2026",
+    sourceDateLabel: "December 23, 2026",
+  },
+
+  {
     dateISO: "2026-11-20",
     slug: "news-florida-emergency-bridge-loans.html",
     lane: "Florida & Local",
