@@ -31,6 +31,67 @@
 window.VAULTARA_LOCAL_NEWS = [
 
   {
+    dateISO: "2026-12-30",
+    slug: "news-sba-california-storm-disaster-loans.html",
+    lane: "National & World",
+    standfirst: "The SBA's December 29 declaration for the late-November storms in Kern, Los Angeles, Santa Barbara and Ventura counties opens business loans of up to $2 million at rates as low as 4% — physical-damage applications due February 26, 2027, economic-injury applications due September 28, 2027.",
+    dateLabel: "December 30, 2026",
+    headline: "SBA opens disaster loans for California storm-hit businesses, with deadlines running into 2027",
+    body: [
+      "The U.S. Small Business Administration announced on December 29, 2026 that low-interest federal disaster loans are available to California businesses, private nonprofits and residents hit by the storms of November 30 to December 4, 2026. The declaration, issued in response to a December 21 request from the California Governor's Office of Emergency Services, covers Kern, Los Angeles, Santa Barbara and Ventura counties. Businesses and nonprofits may borrow up to $2 million to repair or replace disaster-damaged or destroyed real estate, machinery and equipment, inventory and other business assets, and applicants may also be eligible for a loan increase of up to 20% of verified physical damage for mitigation work such as strengthening structures against storm damage.",
+      "The working-capital door is the wider one. The SBA's Economic Injury Disaster Loan program is open to eligible small businesses, small agricultural cooperatives and private nonprofits — including faith-based organizations — that suffered financial losses from the disaster, even if the business itself took no physical damage. Those loans can pay fixed debts, payroll, accounts payable and other bills that could not be paid because of the disaster. Interest rates are as low as 4% for businesses, 3.75% for nonprofits and 3.125% for homeowners and renters, with terms up to 30 years, and no interest accrues and no payments are due until 12 months from the first disbursement. The SBA determines eligibility and sets each loan's amount and terms based on the applicant's financial condition.",
+      "The two deadlines are the dates to hold: physical-damage applications are due February 26, 2027, and economic-injury applications are due September 28, 2027. This is a California declaration, and this page makes no claim that it covers any Florida business — it is reported here because the same two-door structure, physical damage first and economic injury on a longer clock, is how SBA disaster lending worked for Florida Panhandle businesses after Hurricane Isaias, whose own economic-injury deadline runs to July 27, 2027. An owner anywhere learns the same lesson from both declarations: the working-capital door stays open far longer than the damage door, but it still closes, and the file that moves is the prepared one. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+      alt: "The storefront of a small retail business on a main street",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "U.S. Small Business Administration, disaster declaration for the 2026 late November to early December California storms",
+    sourceDateLabel: "December 29, 2026",
+  },
+  {
+    dateISO: "2026-12-30",
+    slug: "news-sba-variable-rate-cap-january-2027.html",
+    lane: "National & World",
+    standfirst: "With prime at 7.25% after the Federal Reserve's December 9 increase, the most a lender can charge on a variable SBA 7(a) loan above $350,000 becomes 10.25% in January 2027 — and since October 1, an SBA loan can refinance a merchant cash advance only if it was converted to a term loan and paid for at least 24 months.",
+    dateLabel: "December 30, 2026",
+    headline: "January's SBA variable-rate ceiling rises to 10.25% as the prime rate reaches 7.25%, and a narrow door opens for refinancing old cash advances",
+    body: [
+      "Owners with a variable-rate business loan will feel the Federal Reserve's December decision in January. The Fed raised its target range by 0.25 points in September and again on December 9, 2026, ending the year at 4% to 4.25%, and the prime rate — the base many business loans are priced from — is now 7.25%. Because the SBA's rate rule uses the prime rate in effect on the first business day of the month, the maximum a lender can charge on a variable 7(a) loan above $350,000 becomes 10.25% in January 2027, up from 10% in December 2026. On a $500,000 loan over 10 years, that quarter-point moves the payment by about $69 a month. These are maximums; a lender can quote less.",
+      "A second rule change matters to owners carrying expensive short-term debt. On October 1, 2026, a new version of the SBA's lending rules, SOP 50 10 8.1, took effect. The version in force since June 2025 did not allow an SBA loan to pay off a merchant cash advance at all. The new one allows it only when all three of these are true: the advance has been converted to a term loan, that term loan has been paid down for at least 24 months, and the business has taken no new advance or similar agreement since the conversion. An advance that is still active does not qualify — and a conventional bank loan, which carries no SBA guarantee, can pay off an active advance if the bank agrees.",
+      "The practical steps follow from the two rules. If you hold a variable-rate loan, ask your lender when the rate resets and what the new payment will be, in dollars, before January's statements arrive. If you hold an old advance, check whether it was ever converted to a term loan and when — that date decides whether the SBA refinance door is open to you at all in 2027. Neither rule changes what any owner already agreed to pay on a fixed agreement. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "Business people reviewing paperwork and plans together at a table with laptops",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Today Capital Group, small business funding news 2026 roundup, reporting Federal Reserve and SBA rules",
+    sourceDateLabel: "December 29, 2026",
+  },
+  {
+    dateISO: "2026-12-30",
+    slug: "news-south-florida-local-loan-programs-miami.html",
+    lane: "Florida & Local",
+    standfirst: "A current roundup of Miami-Dade County programs lists RISE Miami-Dade at up to $75,000 priced at prime minus 1% for owners with a 620+ score and two years on Sunbiz, the Ascendus Florida SSBCI loan at $5,000–$100,000 at 8.99% fixed with a 575 FICO floor, and Miami Bayside Foundation at 6% for $5,000–$125,000.",
+    dateLabel: "December 30, 2026",
+    headline: "South Florida's local loan doors, in plain terms: Miami-Dade programs publish their rates, score floors and fees",
+    body: [
+      "Most Florida owners meet funding first through a local program, not a national headline, so the published terms of Miami-Dade County's local doors are worth reading slowly. RISE Miami-Dade, run through Dade County Federal Credit Union, offers up to $75,000 priced at prime minus 1%, over 60 months — up to 72 months for $75,000 loans — for businesses located in Miami-Dade County with Sunbiz registration of at least two years, gross sales under $5 million, fewer than 50 workers and an owner credit score of 620 or higher, with no bankruptcy or foreclosure in the preceding three years. The Ascendus Florida SSBCI loan offers $5,000 to $100,000 at a fixed 8.99% over up to 60 months for Florida businesses operating at least one year, with revenue under $5 million in one of the last three fiscal years, fewer than 50 employees and a minimum FICO score of 575. Miami Bayside Foundation offers $5,000 to $125,000 — up to $250,000 in certain circumstances — at 6%, for for-profit corporations in Miami-Dade, Broward or Monroe counties, with a 20% cash match for businesses under one year old.",
+      "The fees are part of the price, and this roundup publishes them for the Ascendus loan: a $200 application fee, a closing fee of 5% on loans below $20,000 or 4% above that, a $30 direct-deposit fee, an $80 UCC filing fee, Florida documentary stamp tax of $0.35 per $100 borrowed, and a $150 DMV fee when proceeds buy a vehicle. Florida law helps an owner compare offers like these: the Florida Commercial Financing Disclosure Law requires providers of covered commercial financing to disclose key costs and repayment terms before the transaction is finalized. A published interest rate is not necessarily an APR, and fees raise the total cost of any offer — compare the total dollars, not the headline rate alone.",
+      "None of these programs is automatic, and the roundup is a comparison page, not a lender: each program reviews the business's records, cash flow and owner profile on its own rules, and some doors are narrow by design — Miami Bayside excludes sole proprietorships, and the South Florida Regional Planning Council's revolving loan fund, at $25,000 to $500,000, requires evidence of an attempted bank loan, 10% to 20% owner equity and a bank holding the first lien. The readiness work is the same for every door on this list: know exactly what the money is for, keep registrations and financial records current, and be able to show how the loan would be repaid. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+      alt: "Two business people shaking hands after reaching an agreement",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Business Loans Agency, small business loans in Miami, Florida — program terms roundup",
+    sourceDateLabel: "Updated December 28, 2026",
+  },
+
+  {
     dateISO: "2026-12-29",
     slug: "news-sba-lending-slips-smaller-loans.html",
     lane: "National & World",
