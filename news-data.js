@@ -31,6 +31,67 @@
 window.VAULTARA_LOCAL_NEWS = [
 
   {
+    dateISO: "2026-12-31",
+    slug: "news-florida-fall-flooding-bridge-loans-close-jan-1.html",
+    lane: "Florida & Local",
+    standfirst: "FloridaCommerce's Emergency Bridge Loan Program for businesses hurt by the 2026 Fall Flooding takes applications only through January 1, 2027 — up to $100,000 at zero interest (up to $150,000 for agriculture and aquaculture) across 21 counties, and the window closes sooner if the $10 million runs out.",
+    dateLabel: "December 31, 2026",
+    headline: "Last call for Florida's zero-interest flood bridge loans: the $10 million program for fall-flooding businesses closes January 1",
+    body: [
+      "Florida owners hurt by the 2026 Fall Flooding have one day left on a state door that does not stay open. FloridaCommerce activated the Florida Small Business Emergency Bridge Loan Program with $10 million available, and applications run through January 1, 2027, or until all available funds are exhausted, whichever comes first. Eligible businesses, including sole proprietors, sit in 21 counties: Brevard, Broward, DeSoto, Duval, Flagler, Glades, Hardee, Hendry, Highlands, Indian River, Lake, Martin, Miami-Dade, Monroe, Okeechobee, Palm Beach, Putnam, Seminole, St. Johns, St. Lucie and Volusia. The trigger is specific: the business must have experienced economic injury or physical damage due to the 2026 Fall Flooding.",
+      "The terms are plain. Eligible small businesses may apply for up to $100,000, and agriculture and aquaculture businesses may apply for up to $150,000. The loans are short-term and zero-interest, and they are personal loans using State of Florida funds — not grants, and every dollar must be repaid by the approved applicant. Their purpose is in the name: to bridge the gap between the disaster and the longer-term recovery funding, such as a federal or commercial loan, an insurance claim, or other resources. FloridaCommerce administers the program alongside its fiscal administrator, Florida First Capital Finance Corporation. Reporting on the program's published rules adds that private, for-profit businesses with up to 100 workers may apply, the borrowing owners must hold at least 51% of the business with a credit score of 600 or higher, and the repayment period is one year.",
+      "This is a different activation from the Hurricane Isaias bridge-loan window this page reported in November, which closed November 25 — different storm, different counties, different deadline. For an owner in one of the 21 counties whose fall flooding cost revenue or damaged the premises, the practical point is the calendar: the file that can still move is the one filed by January 1, with damage and revenue records ready to show. A bridge loan is a request for a decision under the program's rules, not a guarantee of one. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+      alt: "The storefront of a small retail business on a main street",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "FloridaCommerce, activation of the Florida Small Business Emergency Bridge Loan Program for the 2026 Fall Flooding",
+    sourceDateLabel: "November 23, 2026",
+  },
+  {
+    dateISO: "2026-12-31",
+    slug: "news-sba-courts-inactive-lenders-2027.html",
+    lane: "National & World",
+    standfirst: "Of about 5,000 institutions holding an SBA lending agreement, 3,500 make no SBA loans at all and only about 1,200 to 1,500 lend actively — so for 2027 the agency is recruiting community banks, with loan origination on its new platform opening to all lenders by January 1.",
+    dateLabel: "December 31, 2026",
+    headline: "The SBA is courting 3,500 lenders that signed up to make its loans and make none — and its new loan system opens to every lender January 1",
+    body: [
+      "The country's main small-business loan guarantee has a bench problem. Of about 8,000 banks, credit unions and savings and loans, about 5,000 hold a lending agreement with the U.S. Small Business Administration — the contract that lets them make SBA loans — but 3,500 of them are not making SBA loans at all. Only about 1,200 to 1,500 institutions are actively making SBA loans, and about 2,300 have SBA loans on their books, a group that includes lenders that used to lend and stopped. According to remarks this month from Thomas Kimsey, the SBA's associate administrator, one of the agency's top goals for 2027 is drawing more community banks into making SBA loans, and it wants both kinds back: lenders that drifted away, and community banks that have never made one.",
+      "The pitch leans on a new online platform. It became mandatory on October 1, 2026 for secondary market guaranty sales — when a lender sells the guaranteed part of an SBA loan to investors to free up cash for more lending. The SBA announced loan origination on the platform on November 5, and all lenders will have access by January 1, with thousands of loans already through it. The agency is also telling banks two things meant to calm their nerves: much of what it asks for is already sitting in the bank's own credit file, and guaranty denials — where the SBA refuses to honor its guarantee — are, in its words, very few and far between. The SBA has not said how many lenders it hopes to add in 2027, or whether it will offer anything beyond the new platform to bring them in.",
+      "An SBA loan is made by a private lender, with the SBA guaranteeing part of it, which is why the number of active lenders matters to an owner: more lenders making these loans means more doors to ask at, and asking around is how an owner compares price. If you plan to borrow in 2027, the simple question for your own bank or credit union is whether it makes SBA loans; if it holds an agreement but does not use it, the agency is now pushing it to start, and its system opens to that lender from January 1. A lender joining the program still reviews each application on its own rules, and a wider bench is not an approval for any one business. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      alt: "A modern office building seen from street level",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Do Not Pay Interest, reporting remarks by SBA Associate Administrator Thomas Kimsey",
+    sourceDateLabel: "December 30, 2026",
+  },
+  {
+    dateISO: "2026-12-31",
+    slug: "news-equifax-lending-falls-defaults-lowest.html",
+    lane: "National & World",
+    standfirst: "Equifax's Small Business Lending Index fell 10.2% from September to October and 12% year over year, while defaults slipped to 3.05%, down 0.26 points from a year earlier — lenders are choosier, and the borrowers they have are paying.",
+    dateLabel: "December 31, 2026",
+    headline: "Small-business lending fell 10.2% in October, but defaults dropped to 3.05% — the lowest since December 2023",
+    body: [
+      "Small businesses took on noticeably less new credit this fall. Equifax's Small Business Lending Index, which tracks new commercial loans and leases, dropped 10.2% from September to October 2026 and was 12% lower than a year earlier. Equifax says October's drop largely reversed an unusually strong September, and the longer view is milder but still points down: over the past 12 months the index averaged about 6% lower than the year before, which the report ties to tighter credit for small firms.",
+      "The same December report carries the encouraging side. Defaults slipped to 3.05%, the lowest level since December 2023 and down 0.26 points from a year earlier. Late payments barely moved: loans 31 to 90 days past due stood at 1.68%, up one hundredth of a point from September, and loans 91 to 180 days past due eased to 0.72%. Bank data points the same mixed way — the Kansas City Fed's survey, published December 17, found new small-business term loans at banks up 12.8% from a year earlier while new credit lines fell 3.5%, and the National Federation of Independent Business says owners paid an average of 8.9% on short-term loans in November, up from 8.5% in October, before the Federal Reserve's December 9 increase.",
+      "For an owner planning to apply in 2027, the two facts belong together: lenders are being choosier, yet the borrowers they have are performing well, so a well-prepared application can still stand out. The report's preparation advice is the readiness work this page returns to: close the 2026 books early and bring the profit-and-loss statement, balance sheet and cash flow current; work out whether cash flow covers the payment before applying; pay down balances where possible; and check both personal and business credit reports for errors a few weeks ahead, because corrections take time. None of that changes a lender's decision by itself — it makes the file readable when the decision is made. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "Business people reviewing paperwork and plans together at a table with laptops",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "American Business Center, reporting Equifax's Small Business Lending Index and Main Street Lending Report for December 2026",
+    sourceDateLabel: "December 30, 2026",
+  },
+
+  {
     dateISO: "2026-12-30",
     slug: "news-sba-california-storm-disaster-loans.html",
     lane: "National & World",
