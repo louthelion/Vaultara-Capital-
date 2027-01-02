@@ -31,6 +31,128 @@
 window.VAULTARA_LOCAL_NEWS = [
 
   {
+    dateISO: "2027-01-02",
+    slug: "news-florida-isaias-physical-deadline-extended-jan-9.html",
+    lane: "Florida & Local",
+    standfirst: "Notices published in the Federal Register on December 31, 2026 extend the Hurricane Isaias physical-damage deadline from December 28 to Saturday, January 9, 2027 for eight Panhandle counties — the economic-injury deadline stays July 27, 2027, and business rates in the original declaration were 4% without credit available elsewhere.",
+    dateLabel: "January 2, 2027",
+    headline: "Panhandle owners get extra time: the SBA extends Hurricane Isaias physical-damage loan applications to January 9",
+    body: [
+      "A deadline this page reported as passed has been moved. Floridians seeking federal loans for physical damage from Hurricane Isaias now have until Saturday, January 9, 2027 to apply to the U.S. Small Business Administration, according to notices published Thursday, December 31, 2026 in the Federal Register. The original deadline was December 28, 2026, and the SBA issued the extension on December 25. One notice amends the agency's main declaration for the hurricane, and a second makes the same change for a related declaration covering private nonprofit organizations. The disaster covers damage from Hurricane Isaias between October 6 and October 12, 2026.",
+      "Eight Florida counties were named as primary disaster areas eligible for both physical damage and economic injury loans: Bay, Escambia, Gulf, Holmes, Okaloosa, Santa Rosa, Walton and Washington. Neighboring areas qualify only for economic injury loans: Calhoun, Franklin, Jackson and Liberty counties in Florida and Baldwin, Covington, Escambia and Geneva counties in Alabama. Thursday's notices changed only the physical damage deadline — applications for economic injury loans remain due July 27, 2027, and all other information in the original declarations stays unchanged. In the original declaration, business physical-damage rates were 4% for those without credit available elsewhere and 8% for those with it, and private nonprofit organizations could borrow for physical damage at 3.625%.",
+      "The earlier SBA figures show work already done and work still possible: as of December 14, the SBA had approved more than $26 million in disaster loans for Florida businesses, nonprofits, homeowners and renters affected by the hurricane — more than $23.6 million for home and personal property loans and more than $2.4 million for business physical damage and economic injury loans. The agency has said loan terms can run up to 30 years and that interest does not begin to accrue and payments are not due until 12 months after the first disbursement. An extension is extra time to file, not a decision on any file: the SBA still sets eligibility, amount and terms on each applicant's financial condition. Vaultara Capital charges no advance fees, and a review is not a promise of approval.",
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+      alt: "The storefront of a small retail business on a main street",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Launchpad Digital, reporting Federal Register notices published December 31, 2026 and the original SBA declaration for Hurricane Isaias",
+    sourceDateLabel: "December 31, 2026",
+  },
+  {
+    dateISO: "2027-01-02",
+    slug: "news-florida-training-grants-iwt-qrt-open-2027.html",
+    lane: "Florida & Local",
+    standfirst: "CareerSource Florida's Incumbent Worker Training reimburses up to 50% of pre-approved training costs — up to 75% for businesses with 25 or fewer employees — capped at $100,000 from a $3 million statewide pot, while Quick Response Training holds $7.5 million for companies creating new full-time jobs; Florida runs no general-purpose cash grant for small businesses.",
+    dateLabel: "January 2, 2027",
+    headline: "Florida's state business grants are training grants: $3 million for current workers and $7.5 million for new hires stay open into June 2027",
+    body: [
+      "An owner searching for a Florida state grant should know the shape of what the state actually runs. Florida's state government does not run a general-purpose cash grant for small businesses; what it runs are training grants through CareerSource Florida, which pays back part of what a business spends training employees — and retail businesses are not eligible for the main one. Both programs below are open for the period from July 2026 to June 2027, on the program pages and guidelines read on January 1, 2027.",
+      "Incumbent Worker Training is the one most small businesses can use. A business chooses a training provider, CareerSource Florida approves the training costs before the training starts, and the program reimburses part of them: up to 50% for most companies, and up to 75% for a business with 25 or fewer employees or one in a rural county, a distressed area, a brownfield or a HUBZone, capped at $100,000 per grant, from $3 million statewide, with awards made monthly and one award per company every other year. It is for for-profit companies operating at least one year, training W-2 employees who work at least 37.5 hours a week and have been with the company six months; retail establishments are not eligible. The timing rule decides many files: apply at least 45 business days before the training starts, and train only after the contract is fully executed — training that starts before the contract is in place is not reimbursed, and trainee wages and travel are not paid.",
+      "Quick Response Training is the hiring version. It pays part of the cost of customized training — trainers, curriculum and materials, not trainee wages — for companies creating new, permanent, full-time jobs of 37.5 hours a week or more in qualified targeted industries, with non-degree training of 24 months or less. The statewide pot is $7.5 million, first-time applicants are put first, and CareerSource posts a notice when funds run out. A business that is not adding full-time jobs does not qualify for this one. Neither program is a cash grant for general costs, and neither is an approval promised in advance: each application is read on its own rules and timing. Vaultara Capital charges no advance fees, and a review is not a promise of approval.",
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "Business people reviewing paperwork and plans together at a table with laptops",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "SupplierDiversity.com, Florida small business grants in 2027, reporting CareerSource Florida program pages and guidelines read January 1, 2027",
+    sourceDateLabel: "January 1, 2027",
+  },
+  {
+    dateISO: "2027-01-02",
+    slug: "news-january-prime-benchmark-jan-4-peg-rate.html",
+    lane: "National & World",
+    standfirst: "Because January 1 was a federal holiday and January 2 is a Saturday, the first business day that sets January's prime-based SBA ceilings is Monday, January 4: if prime holds at 7.25% that day, the variable ceilings apply as reported here yesterday, and the SBA's separate Optional Peg Rate for January through March is 5.25%.",
+    dateLabel: "January 2, 2027",
+    headline: "January's SBA prime benchmark is not set until Monday, January 4 — and the January–March peg rate is 5.25%",
+    body: [
+      "Yesterday this page published January's SBA rate ceilings with a condition attached, and today the calendar part of that condition can be stated precisely. When prime is the base rate, the SBA uses the prime rate on the first business day of the month, and the initial maximum is set on the application receipt date. January 1, 2027 was a federal holiday and January 2 is a Saturday, so that first business day is Monday, January 4. If the bank prime rate holds at 7.25% on January 4, the maximum variable rate on a prime-based SBA 7(a) loan over $350,000 will be 10.25% — compared with 9.75% in August — with the smaller-loan ceilings at 13.75% on $50,000 or less, 13.25% over $50,000 to $250,000 and 11.75% over $250,000 to $350,000, up to the standard 7(a) maximum of $5 million. Until January 4, those January figures remain conditional on prime holding, exactly as the source states them.",
+      "Two related benchmarks in the same report are not the prime-based ceilings, and an owner should not mix them up. The SBA's notice for January through March sets the Optional Peg Rate, an alternative benchmark for variable-rate SBA loans, at 5.25%. The same notice caps the third-party lender's portion of a 504 project at six points over New York prime — 13.25% assuming a 7.25% prime — unless applicable state law imposes a lower maximum; that is not the fixed rate on the Certified Development Company's portion of a 504 loan. The report also puts a payment on the change: on a hypothetical $500,000, 10-year loan, the move from August's 9.75% cap to a conditional January 10.25% cap is about $138 more per month and roughly $16,600 more in total interest, assuming monthly amortization, a constant rate throughout the term and no fees.",
+      "What owners actually reported paying moved faster than prime over the fall. In NFIB's November Small Business Economic Trends survey, owners reported paying an average of 8.9% on short-maturity loans, up 0.4 points from October and 1.4 points from August's 7.5%, while prime rose only a quarter point over that August-to-November period — and the report cautions that changing borrower and loan mixes can influence the average, so the rise does not by itself prove a direct pass-through from Federal Reserve policy. A ceiling is not a quote, and a benchmark date is not an approval date: lenders can price below the ceiling and still review each file on its own credit, cash flow and collateral. Vaultara Capital charges no advance fees, and a review is not a promise of approval.",
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      alt: "A modern office building seen from street level",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "Funder Intel, business loan rates for 2027, reporting Federal Reserve decisions and H.15 data, the SBA January–March notice and NFIB's November survey",
+    sourceDateLabel: "December 31, 2026",
+  },
+
+  {
+    dateISO: "2027-01-01",
+    slug: "news-florida-disaster-amendment-public-assistance-only.html",
+    lane: "Florida & Local",
+    standfirst: "A Florida disaster amendment published in the Federal Register on December 31, 2026 is designated Public Assistance Only — it reimburses government agencies and certain nonprofits and opens no new SBA disaster loans for small businesses, so it creates nothing on a business's credit file.",
+    dateLabel: "January 1, 2027",
+    headline: "Florida's December 31 disaster amendment is Public Assistance Only — it opens no new SBA loans for businesses",
+    body: [
+      "A Florida business owner reading disaster headlines this week could easily take one of them the wrong way. On December 31, 2026, the Federal Register published an amendment to a major disaster declaration for the State of Florida, expanding the scope of federal Public Assistance funding tied to the existing disaster. The designation is the story: Public Assistance Only directs federal reimbursement toward public infrastructure and government agency costs — counties, municipalities and certain nonprofits, for debris removal, emergency protective measures and repair of public facilities. It does not create an SBA Economic Injury Disaster Loan program for Florida small businesses under this amendment, and it does not open a new application window for owners.",
+      "The credit-file point follows from the same designation, and it is the reason this page reports a non-event carefully. Public Assistance dollars flow to government entities, not to a private business's EIN, so this amendment creates no new loan, no new tradeline and no new SBA loan number — nothing for Dun & Bradstreet, Experian Business or Equifax Business Credit to report for a private business. That is different from an EIDL-eligible declaration, where an approved loan does eventually appear as a new account once SBA reporting and servicing reach the bureaus. Florida has had disaster amendments in past cycles that did expand SBA eligibility directly; this one is narrower, and the designation line is what tells an owner which kind it is.",
+      "The practical step is a reading habit, not an application. Before changing any funding plan on a disaster headline, check whether the notice says Public Assistance or Individual Assistance and EIDL — only the second opens business loans. The doors that are genuinely open to Florida owners today are the ones already on this page, each on its own rules and deadlines. A declaration that opens nothing is still worth reporting plainly, because an owner who waits for a window that never opened loses time that a real door could have used. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+      alt: "The storefront of a small retail business on a main street",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "BCC Supplies, reporting the Federal Register amendment to Florida's major disaster declaration published December 31, 2026",
+    sourceDateLabel: "Updated January 1, 2027",
+  },
+  {
+    dateISO: "2027-01-01",
+    slug: "news-tampa-directlend-500-million-requested.html",
+    lane: "Florida & Local",
+    standfirst: "Tampa-based DirectLend AI says its lender-matching platform has now processed $500 million in requested small-business loan amounts — a demand signal from owners, not $500 million lent, and a reminder that a match is a starting point, not an approval.",
+    dateLabel: "January 1, 2027",
+    headline: "A Tampa matching platform passes $500 million in requested business loans — requested, not funded",
+    body: [
+      "A Florida number worth reading precisely closed the year. DirectLend AI, an online matching platform based in Tampa and supported by Embarc Collective, a Tampa startup platform, announced on December 30, 2026 that it has reached $500 million in total requested small-business loans processed through its platform. The word that decides what the number means is “requested”: $500 million is the cumulative value of the loan amounts users asked for and were matched on, not money lent, approved or funded. The company says the milestone reflects growing demand among small and medium-sized business owners for data-driven paths to financing.",
+      "How the platform works is the useful part for an owner. It analyzes dozens of data points from each business profile to match owners with lenders suited to their financial situations, across funding options that may include SBA loans, lines of credit and other business financing, acting as an intermediary layer between owners and a network of lending partners. The businesses using it span needs from day-to-day cash flow to operational expansion, and the company says the structured process is aimed at owners who may lack the time or resources to evaluate multiple lenders on their own.",
+      "For a Florida owner, a matching platform and a lender are different doors, and the difference decides what to expect. A match introduces a file to lenders; each lender still underwrites on its own rules, asks for its own records, and sets its own price — and a platform's requested-loan total says nothing about any one business's approval odds. The readiness work is unchanged by which door an owner knocks on first: a clear purpose for the money, current financial records, and a repayment story a lender can follow. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+      alt: "Two business people shaking hands after reaching an agreement",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "DirectLend AI announcement, reported by Unspoiled News (Global News Lines)",
+    sourceDateLabel: "December 30, 2026",
+  },
+  {
+    dateISO: "2027-01-01",
+    slug: "news-sba-january-2027-rate-caps-full-table.html",
+    lane: "National & World",
+    standfirst: "January SBA 7(a) applications are measured against prime on the first business day of January — at 7.25% prime the variable ceilings run from 10.25% above $350,000 to 13.75% on loans of $50,000 or less, fixed ceilings reach 15.25%, and December's 504 CDC rates were about 6.66% for 25 years.",
+    dateLabel: "January 1, 2027",
+    headline: "January's full SBA rate ceilings, by loan size: 10.25% to 13.75% variable, up to 15.25% fixed, at a 7.25% prime",
+    body: [
+      "This page reported on December 30 that the largest SBA loans face a 10.25% variable ceiling in January; the full table by loan size is the new-year version of that story. The bank prime loan rate rose from 7.00% to 7.25% on December 10, 2026, after the Federal Reserve raised its target range on December 9 — the Federal Reserve's H.15 release shows prime at 7.00% on December 9 and 7.25% from December 10 onward. Because SBA 7(a) ceilings are prime plus a maximum spread, and because an application is measured against the prime in effect on the first business day of the month the SBA receives it, January applications carry the higher base. If prime holds at 7.25% into that first business day, the variable-rate ceilings are 13.75% on loans of $50,000 or less (prime plus 6.5), 13.25% from $50,001 to $250,000 (plus 6.0), 11.75% from $250,001 to $350,000 (plus 4.5) and 10.25% above $350,000 (plus 3.0). The maximum 7(a) loan amount is $5 million.",
+      "Fixed-rate ceilings sit higher, because the lender carries the rate risk for the whole term: at a 7.25% prime they are 15.25% on loans of $25,000 or less, 14.25% from $25,001 to $50,000, 13.25% from $50,001 to $250,000 and 12.25% above $250,000 — a quarter point above December's fixed ceilings across the board. Not every SBA product moves with prime. The CDC portion of a 504 loan prices from Treasury yields at a monthly debenture sale and is fixed for the life of the loan; December 2026 CDC effective rates were about 6.66% for 25 years, 6.65% for 20 years and 6.58% for 10 years, on the CDC share of a project only, with the bank's first mortgage priced separately. SBA microloans, up to $50,000 through nonprofit intermediaries, typically run about 8% to 13%.",
+      "The payment math shows why the spread matters more than the calendar. On a $400,000 loan repaid over 10 years, the payment at December's 10.00% ceiling is about $5,286 a month and at January's 10.25% ceiling about $5,342 — roughly $56 more a month. A $50,000 loan over 10 years moves from about $761 at 13.50% to about $769 at 13.75%. A ceiling is not a quote: lenders can and do price below it on credit, time in business, collateral and cash flow, so the questions that protect an owner are the article's own checklist — ask for the spread in writing, not just the rate; confirm which month's base rate applies; price the fixed option as well; add the guaranty and servicing fees to the comparison; and stress-test cash flow at prime plus another full point before signing. Vaultara Capital charges no advance fees, and a review is not a promise of approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "Business people reviewing paperwork and plans together at a table with laptops",
+      credit: "Photo via Unsplash \u2014 free-license library photo",
+    },
+    source: "19ADM, SBA loan rates 2027, reporting SBA 7(a) ceilings, the Federal Reserve H.15 release and NerdWallet's December 2026 summary",
+    sourceDateLabel: "Updated January 1, 2027",
+  },
+
+  {
     dateISO: "2026-12-31",
     slug: "news-florida-fall-flooding-bridge-loans-close-jan-1.html",
     lane: "Florida & Local",
